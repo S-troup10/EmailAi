@@ -1,8 +1,9 @@
-﻿@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap');
+﻿@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
 
 :root {
-  font-family: 'Space Grotesk', system-ui, sans-serif;
-  line-height: 1.5;
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
   font-weight: 400;
   color-scheme: light;
   font-synthesis: none;
@@ -10,15 +11,16 @@
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 
-  --bg: #f6f7f9;
-  --ink: #0a0d12;
-  --muted: #5f6b7a;
-  --panel: rgba(255, 255, 255, 0.82);
-  --border: rgba(15, 23, 42, 0.12);
-  --accent: #3a7bff;
-  --accent-2: #67e8f9;
-  --shadow: 0 22px 60px rgba(15, 23, 42, 0.08);
-  --glow: 0 15px 40px rgba(58, 123, 255, 0.25);
+  --bg: #f9fafb;
+  --ink: #0f172a;
+  --muted: #6b7280;
+  --muted-2: #9ca3af;
+  --panel: rgba(255, 255, 255, 0.78);
+  --border: rgba(15, 23, 42, 0.08);
+  --accent: #6366f1;
+  --accent-soft: #a5b4fc;
+  --shadow: 0 24px 60px rgba(15, 23, 42, 0.08);
+  --glow: 0 12px 32px rgba(99, 102, 241, 0.2);
 }
 
 * {
@@ -40,7 +42,7 @@ a {
 button {
   font-family: inherit;
   cursor: pointer;
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, color 0.2s ease;
 }
 
 button:hover {
@@ -50,7 +52,7 @@ button:hover {
 
 button:focus-visible,
 input:focus-visible {
-  outline: 2px solid rgba(58, 123, 255, 0.6);
+  outline: 2px solid rgba(99, 102, 241, 0.6);
   outline-offset: 2px;
 }
 
